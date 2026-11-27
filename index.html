@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ita Bag Designer</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: #f7f5f3;
+      color: #403b3b;
+    }
+
+    header {
+      text-align: center;
+      padding: 65px 20px 45px;
+    }
+
+    h1 {
+      font-size: 32px;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      color: #817979;
+      line-height: 1.8;
+    }
+
+    main {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .choices {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #e8e1df;
+      border-radius: 14px;
+      padding: 30px 24px;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+    }
+
+    .card h2 {
+      font-size: 21px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #817979;
+      font-size: 14px;
+      line-height: 1.8;
+      min-height: 50px;
+    }
+
+    .link-button {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 12px 28px;
+      background: #796b70;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 14px;
+    }
+
+    .link-button:hover {
+      background: #5f5156;
+    }
+
+    footer {
+      text-align: center;
+      padding: 45px 15px 25px;
+      color: #999090;
+      font-size: 12px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Ita Bag Designer</h1>
+    <p>
+      Create your own special ita bag.<br>
+      Choose your favorite design and start creating.
+    </p>
+  </header>
+
+  <main>
+    <div class="choices">
+
+      <section class="card">
+        <h2>Check Design</h2>
+        <p>
+          チェック柄の背景で、<br>
+          お気に入りのグッズを自由に配置。
+        </p>
+        <a class="link-button" href="Check.html">
+          Start Designing
+        </a>
+      </section>
+
+      <section class="card">
+        <h2>Manga Design</h2>
+        <p>
+          漫画風の背景や吹き出しで、<br>
+          推しを印象的に演出。
+        </p>
+        <a class="link-button" href="manga.html">
+          Start Designing
+        </a>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    Ita Bag Designer
+  </footer>
+
+</body>
+</html>
