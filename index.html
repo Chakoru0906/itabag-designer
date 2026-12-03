@@ -2,136 +2,199 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ita Bag Designer</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oshikatsu Tools</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+<style>
+* {
+  box-sizing: border-box;
+}
 
-    body {
-      margin: 0;
-      font-family: sans-serif;
-      background: #f7f5f3;
-      color: #403b3b;
-    }
+body {
+  margin: 0;
+  font-family: sans-serif;
+  color: #494247;
+  background: #faf8f7;
+}
 
-    header {
-      text-align: center;
-      padding: 65px 20px 45px;
-    }
+header {
+  background: #eee5e5;
+  padding: 65px 20px 55px;
+  text-align: center;
+}
 
-    h1 {
-      font-size: 32px;
-      letter-spacing: 2px;
-      margin-bottom: 12px;
-    }
+.site-label {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #967c82;
+}
 
-    header p {
-      color: #817979;
-      line-height: 1.8;
-    }
+header h1 {
+  font-size: 34px;
+  letter-spacing: 2px;
+  margin: 18px 0 12px;
+}
 
-    main {
-      max-width: 850px;
-      margin: 0 auto;
-      padding: 20px;
-    }
+header p {
+  color: #766a6e;
+  line-height: 1.8;
+  font-size: 14px;
+}
 
-    .choices {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 22px;
-    }
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 45px 22px;
+}
 
-    .card {
-      background: white;
-      border: 1px solid #e8e1df;
-      border-radius: 14px;
-      padding: 30px 24px;
-      text-align: center;
-      box-shadow: 0 4px 14px rgba(0,0,0,0.04);
-    }
+.section-title {
+  margin-bottom: 25px;
+}
 
-    .card h2 {
-      font-size: 21px;
-      margin-bottom: 12px;
-    }
+.section-title h2 {
+  font-size: 22px;
+  margin: 0 0 8px;
+}
 
-    .card p {
-      color: #817979;
-      font-size: 14px;
-      line-height: 1.8;
-      min-height: 50px;
-    }
+.section-title p {
+  font-size: 13px;
+  color: #958b8e;
+}
 
-    .link-button {
-      display: inline-block;
-      margin-top: 18px;
-      padding: 12px 28px;
-      background: #796b70;
-      color: white;
-      text-decoration: none;
-      border-radius: 30px;
-      font-size: 14px;
-    }
+.tool-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
 
-    .link-button:hover {
-      background: #5f5156;
-    }
+.tool-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: white;
+  border: 1px solid #eee7e7;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.2s;
+}
 
-    footer {
-      text-align: center;
-      padding: 45px 15px 25px;
-      color: #999090;
-      font-size: 12px;
-    }
-  </style>
+.tool-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(70, 50, 50, 0.08);
+}
+
+.tool-image {
+  height: 145px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 55px;
+}
+
+.check-bg {
+  background: #f0e9df;
+  color: #806c58;
+}
+
+.manga-bg {
+  background: #eee5ed;
+  color: #82677f;
+}
+
+.tool-info {
+  padding: 20px;
+}
+
+.tool-category {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #a08b90;
+}
+
+.tool-info h3 {
+  margin: 9px 0;
+  font-size: 19px;
+}
+
+.tool-info p {
+  color: #898084;
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 44px;
+}
+
+.tool-link {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 12px;
+  color: #92757d;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  color: #aaa0a2;
+  font-size: 11px;
+}
+
+@media (max-width: 500px) {
+  header h1 {
+    font-size: 28px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h1>Ita Bag Designer</h1>
-    <p>
-      Create your own special ita bag.<br>
-      Choose your favorite design and start creating.
-    </p>
-  </header>
+<header>
+  <div class="site-label">OSHIKATSU TOOL COLLECTION</div>
+  <h1>Oshikatsu Tools</h1>
+  <p>
+    推し活をもっと楽しく、もっと自由に。<br>
+    あなたの「作りたい」をサポートするツール集。
+  </p>
+</header>
 
-  <main>
-    <div class="choices">
+<main>
+  <div class="section-title">
+    <h2>Tool Collection</h2>
+    <p>お気に入りのツールを選んでください。</p>
+  </div>
 
-      <section class="card">
-        <h2>Check Design</h2>
-        <p>
-          チェック柄の背景で、<br>
-          お気に入りのグッズを自由に配置。
-        </p>
-        <a class="link-button" href="Check.html">
-          Start Designing
-        </a>
-      </section>
+  <div class="tool-list">
 
-      <section class="card">
-        <h2>Manga Design</h2>
-        <p>
-          漫画風の背景や吹き出しで、<br>
-          推しを印象的に演出。
-        </p>
-        <a class="link-button" href="manga.html">
-          Start Designing
-        </a>
-      </section>
+    <!-- ツール①：チェック柄デザイン -->
+    <a class="tool-card" href="Check.html">
+      <div class="tool-image check-bg">▦</div>
+      <div class="tool-info">
+        <div class="tool-category">ITABAG DESIGN</div>
+        <h3>Check Design</h3>
+        <p>チェック柄の背景で、オリジナルの痛バッグをデザイン。</p>
+        <span class="tool-link">OPEN TOOL →</span>
+      </div>
+    </a>
 
-    </div>
-  </main>
+    <!-- ツール②：漫画風デザイン -->
+    <a class="tool-card" href="manga.html">
+      <div class="tool-image manga-bg">✧</div>
+      <div class="tool-info">
+        <div class="tool-category">ITABAG DESIGN</div>
+        <h3>Manga Design</h3>
+        <p>漫画風の背景や吹き出しで、推しを印象的に演出。</p>
+        <span class="tool-link">OPEN TOOL →</span>
+      </div>
+    </a>
 
-  <footer>
-    Ita Bag Designer
-  </footer>
+    <!-- 新しいツールは、この下に追加 -->
+
+  </div>
+</main>
+
+<footer>
+  Oshikatsu Tools
+</footer>
 
 </body>
 </html>
