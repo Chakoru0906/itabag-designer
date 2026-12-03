@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Oshikatsu Tools</title>
+<title>推し活ツール集</title>
 
 <style>
 * {
@@ -13,35 +13,57 @@
 
 body {
   margin: 0;
-  font-family: sans-serif;
+  font-family: "Yu Gothic", "Meiryo", sans-serif;
   color: #494247;
   background: #faf8f7;
 }
 
+/* ヘッダー */
 header {
   background: #eee5e5;
-  padding: 65px 20px 55px;
+  padding: 60px 20px 45px;
   text-align: center;
 }
 
 .site-label {
-  font-size: 11px;
-  letter-spacing: 3px;
+  font-size: 12px;
+  letter-spacing: 2px;
   color: #967c82;
 }
 
 header h1 {
   font-size: 34px;
-  letter-spacing: 2px;
   margin: 18px 0 12px;
 }
 
 header p {
   color: #766a6e;
-  line-height: 1.8;
+  line-height: 1.9;
   font-size: 14px;
 }
 
+/* ナビゲーション */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 17px;
+  background: white;
+  border-bottom: 1px solid #eee7e7;
+}
+
+nav a {
+  color: #75666b;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: #b07c8b;
+}
+
+/* メイン */
 main {
   max-width: 1000px;
   margin: auto;
@@ -62,6 +84,7 @@ main {
   color: #958b8e;
 }
 
+/* ツールカード */
 .tool-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -107,8 +130,7 @@ main {
 }
 
 .tool-category {
-  font-size: 10px;
-  letter-spacing: 1px;
+  font-size: 11px;
   color: #a08b90;
 }
 
@@ -120,27 +142,57 @@ main {
 .tool-info p {
   color: #898084;
   font-size: 13px;
-  line-height: 1.7;
-  min-height: 44px;
+  line-height: 1.8;
+  min-height: 45px;
 }
 
 .tool-link {
   display: inline-block;
   margin-top: 10px;
-  font-size: 12px;
+  font-size: 13px;
   color: #92757d;
 }
 
+/* ガイド案内 */
+.guide-section {
+  margin-top: 65px;
+  padding: 30px;
+  background: #f1ebea;
+  border-radius: 15px;
+}
+
+.guide-section h2 {
+  font-size: 21px;
+  margin-top: 0;
+}
+
+.guide-section p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #766a6e;
+}
+
+.guide-link {
+  color: #92757d;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+/* フッター */
 footer {
   text-align: center;
   padding: 35px 15px;
   color: #aaa0a2;
-  font-size: 11px;
+  font-size: 12px;
 }
 
 @media (max-width: 500px) {
   header h1 {
     font-size: 28px;
+  }
+
+  nav {
+    gap: 18px;
   }
 }
 </style>
@@ -149,51 +201,82 @@ footer {
 <body>
 
 <header>
-  <div class="site-label">OSHIKATSU TOOL COLLECTION</div>
-  <h1>Oshikatsu Tools</h1>
+  <div class="site-label">推し活をもっと楽しく</div>
+  <h1>推し活ツール集</h1>
   <p>
-    推し活をもっと楽しく、もっと自由に。<br>
-    あなたの「作りたい」をサポートするツール集。
+    あなたの「作りたい」をサポートする、<br>
+    推し活のための便利なツールと情報をお届けします。
   </p>
 </header>
 
+<nav>
+  <a href="#tools">ツール一覧</a>
+  <a href="articles/index.html">作り方ガイド</a>
+  <a href="#about">このサイトについて</a>
+</nav>
+
 <main>
-  <div class="section-title">
-    <h2>Tool Collection</h2>
-    <p>お気に入りのツールを選んでください。</p>
-  </div>
 
-  <div class="tool-list">
+  <section id="tools">
+    <div class="section-title">
+      <h2>ツール一覧</h2>
+      <p>推し活に役立つオリジナルツールを紹介します。</p>
+    </div>
 
-    <!-- ツール①：チェック柄デザイン -->
-    <a class="tool-card" href="Check.html">
-      <div class="tool-image check-bg">▦</div>
-      <div class="tool-info">
-        <div class="tool-category">ITABAG DESIGN</div>
-        <h3>Check Design</h3>
-        <p>チェック柄の背景で、オリジナルの痛バッグをデザイン。</p>
-        <span class="tool-link">OPEN TOOL →</span>
-      </div>
+    <div class="tool-list">
+
+      <!-- ツール① -->
+      <a class="tool-card" href="Check.html">
+        <div class="tool-image check-bg">▦</div>
+        <div class="tool-info">
+          <div class="tool-category">痛バッグ制作</div>
+          <h3>チェック柄デザイン</h3>
+          <p>チェック柄の背景で、オリジナルの痛バッグをデザインできます。</p>
+          <span class="tool-link">ツールを使う →</span>
+        </div>
+      </a>
+
+      <!-- ツール② -->
+      <a class="tool-card" href="manga.html">
+        <div class="tool-image manga-bg">✧</div>
+        <div class="tool-info">
+          <div class="tool-category">痛バッグ制作</div>
+          <h3>漫画風デザイン</h3>
+          <p>漫画風の背景や吹き出しで、推しを印象的に演出できます。</p>
+          <span class="tool-link">ツールを使う →</span>
+        </div>
+      </a>
+
+      <!-- 新しいツールは、この下に追加 -->
+
+    </div>
+  </section>
+
+  <section class="guide-section">
+    <h2>推し活の作り方ガイド</h2>
+    <p>
+      痛バッグや痛ロゼットなど、推しグッズの作り方や
+      制作のコツを紹介していく予定です。
+    </p>
+    <a class="guide-link" href="articles/index.html">
+      作り方ガイドを見る →
     </a>
+  </section>
 
-    <!-- ツール②：漫画風デザイン -->
-    <a class="tool-card" href="manga.html">
-      <div class="tool-image manga-bg">✧</div>
-      <div class="tool-info">
-        <div class="tool-category">ITABAG DESIGN</div>
-        <h3>Manga Design</h3>
-        <p>漫画風の背景や吹き出しで、推しを印象的に演出。</p>
-        <span class="tool-link">OPEN TOOL →</span>
-      </div>
-    </a>
+  <section id="about" style="margin-top: 55px;">
+    <div class="section-title">
+      <h2>このサイトについて</h2>
+      <p>
+        推し活をもっと楽しく、もっと自由に。<br>
+        ものづくりを楽しむ方に向けて、便利なツールや情報を発信しています。
+      </p>
+    </div>
+  </section>
 
-    <!-- 新しいツールは、この下に追加 -->
-
-  </div>
 </main>
 
 <footer>
-  Oshikatsu Tools
+  推し活ツール集
 </footer>
 
 </body>
